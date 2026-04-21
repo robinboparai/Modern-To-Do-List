@@ -1,6 +1,6 @@
 # To-Do List Project
 
-A modern glassmorphism to-do list web app built with HTML, CSS, and JavaScript. It lets users add tasks, mark them as completed, filter tasks, and clear completed items. Tasks are saved in `localStorage`, so they stay available after refreshing the page. fileciteturn0file0 fileciteturn0file1
+A modern glassmorphism to-do list web app built with HTML, CSS, and JavaScript. It lets users add tasks, mark them as completed, filter tasks, and clear completed items. Tasks are saved in `localStorage`, so they stay available after refreshing the page.
 
 ## Features
 
@@ -33,7 +33,7 @@ A modern glassmorphism to-do list web app built with HTML, CSS, and JavaScript. 
 
 ## About the Design
 
-The app uses a glassmorphism-style card layout, soft transparency, rounded corners, and a dark gradient background. The task list includes smooth completed-state styling and a clean filter toolbar. fileciteturn0file2
+The app uses a glassmorphism-style card layout, soft transparency, rounded corners, and a dark gradient background. The task list includes smooth completed-state styling and a clean filter toolbar. 
 
 ## Future Improvements
 
