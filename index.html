@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List Project</title>
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  
+  <main class="app-shell">
+
+    
+    <section class="todo-card">
+
+      
+      <header class="hero">
+        <h1>To-Do List</h1>
+        <p>This is a simple to-do list application to manage daily tasks.</p>
+      </header>
+
+      
+      <form id="todo-form" class="composer">
+
+        <div class="input-wrap">
+          <input 
+            id="todo-input" 
+            type="text" 
+            placeholder="Enter your task here..." 
+            maxlength="80"
+          >
+        </div>
+
+        <button type="submit" class="primary-btn">
+          Add Task
+        </button>
+
+      </form>
+
+      
+      <section class="toolbar">
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="active" type="button">Pending</button>
+          <button class="filter-btn" data-filter="completed" type="button">Completed</button>
+        </div>
+
+        <div class="stats">
+          <span id="task-count">0 tasks</span>
+        </div>
+
+      </section>
+
+      
+      <ul id="task-list" class="task-list"></ul>
+
+      
+      <footer class="footer-actions">
+        <button id="clear-completed" class="ghost-btn">
+          Clear Completed Tasks
+        </button>
+      </footer>
+
+    </section>
+
+  </main>
+
+  
+  <script src="script.js"></script>
+
+</body>
+</html>
